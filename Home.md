@@ -1,7 +1,5 @@
 Welcome to the escs wiki!
 
-![screenshot-1](https://github.com/iogf/escs/wiki/screenshot-1.jpg)
-
 In this Wiki you'll find enough documentation to learn how to use escs as an IDE
 as well as extending escs with plugins.
 
