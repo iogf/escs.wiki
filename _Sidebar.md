@@ -1,7 +1,7 @@
 #### [Home](https://github.com/iogf/escs/wiki/Home)
 #### [Screenshots](https://github.com/iogf/escs/wiki/Screenshots)
 #### [Getting Started](https://github.com/iogf/escs/wiki/Getting-Started)
-#### [Open\Save](https://github.com/iogf/escs/wiki/Open-Save.md)
+#### [Open\Save](https://github.com/iogf/escs/wiki/Open-Save)
 #### [Line Scroll](https://github.com/iogf/escs/wiki/Line-Scroll)
 #### [Page Scroll](https://github.com/iogf/escs/wiki/Page-Scroll)
 #### [Range Selection](https://github.com/iogf/escs/wiki/Range-Selection)
