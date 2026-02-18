@@ -34,3 +34,28 @@ Delete selected text.
 Delete the cursor line.
 
     <Key-D>
+
+It copies selected text with a new line seperator.
+
+
+    <Key-y>
+
+In Extra mode.
+
+**Note:** For getting in Extra mode just press.
+
+    <Alt-v>
+
+To get back in Normal mode just press.
+
+    <Escape>
+
+Cut selected text with a new line separator.
+
+    <Key-u>
+
+In Extra mode.
+
+Paste text as a block, it means if you have copied a block of text
+with block selection it pastes the block in the cursor position.
+
