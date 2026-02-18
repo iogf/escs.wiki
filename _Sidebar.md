@@ -46,7 +46,6 @@
 #### [Xstr Tags](https://github.com/iogf/escs/wiki/Xstr-Tags)
 #### [Keycommand Plugins](https://github.com/iogf/escs/wiki/Keycommand-Plugins)
 #### [Command line](https://github.com/iogf/escs/wiki/Command-line)
-#### [Registers](https://github.com/iogf/escs/wiki/Registers)
 #### [Tkinter Events](https://github.com/iogf/escs/wiki/Tkinter-Events)
 #### [Xstr Widget](https://github.com/iogf/escs/wiki/Xstr-Widget)
 #### [Adding Modes](https://github.com/iogf/escs/wiki/Adding-Modes)
