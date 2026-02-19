@@ -12,5 +12,3 @@ Add block selection in Normal mode from the selection mark to the cursor positio
 Remove block selection from the starting selection mark to the cursor position.
 
     <Key-X>
-
-The previosu keystroke works also in Normal momde.
