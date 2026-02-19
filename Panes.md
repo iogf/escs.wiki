@@ -13,3 +13,20 @@ It is used to close a split.
 
     <Alt-X>
 
+In order to switch focus, the following keystrokes are available in Main mode.
+
+Jump one pane left.
+
+    <Alt-H>
+
+Jump one pane right.
+
+    <Alt-L>
+
+Jump one pane up.
+
+    <Alt-K>
+
+Jump one pane down.
+
+    <Alt-J>
