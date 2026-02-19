@@ -22,6 +22,7 @@
 #### [Fsearch Plugin](https://github.com/iogf/escs/wiki/Fstmt-Plugin)
 #### [Html Syntax Checker](https://github.com/iogf/escs/wiki/Html-Syntax-Checker)
 #### [Python Completion](https://github.com/iogf/escs/wiki/Python-Completion)
+#### [Python Mode](https://github.com/iogf/escs/wiki/Python-Mode)
 #### [Vulture Plugin](https://github.com/iogf/escs/wiki/Vulture-Plugin)
 #### [Mypy Plugin](https://github.com/iogf/escs/wiki/Mypy)
 #### [Pyflakes Plugin](https://github.com/iogf/escs/wiki/Pyflakes)
