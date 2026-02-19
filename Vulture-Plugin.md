@@ -1,6 +1,6 @@
 Escs integrates with Vulture that is used to find and remove unused or dead code.
 
-The following keystrokes are available.
+The following keystrokes are available in Python mode.
 
 Check module.
 
