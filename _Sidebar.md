@@ -16,6 +16,7 @@
 #### [The escsrc File](https://github.com/iogf/escs/wiki/The-escsrc-File)
 #### [Regex Search](https://github.com/iogf/escs/wiki/Regex-Search)
 #### [Word Search](https://github.com/iogf/escs/wiki/Word-Search)
+#### [Code Comments](https://github.com/iogf/escs/wiki/Code-Comments)
 #### [Sniper Plugin](https://github.com/iogf/escs/wiki/Sniper-Plugin)
 #### [Fsniffer Plugin](https://github.com/iogf/escs/wiki/Fsniffer-Plugin)
 #### [Fsearch Plugin](https://github.com/iogf/escs/wiki/Fstmt-Plugin)
