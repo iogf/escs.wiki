@@ -13,7 +13,7 @@
 #### [Panes](https://github.com/iogf/escs/wiki/Panes)
 #### [Quick Search](https://github.com/iogf/escs/wiki/Quick-Search)
 #### [Spots](https://github.com/iogf/escs/wiki/Spots)
-#### [The escsrc File](https://github.com/iogf/escs/wiki/The-escsrc-File)
+#### [File escsrc](https://github.com/iogf/escs/wiki/File-escsrc)
 #### [Regex Search](https://github.com/iogf/escs/wiki/Regex-Search)
 #### [Word Search](https://github.com/iogf/escs/wiki/Word-Search)
 #### [Code Comments](https://github.com/iogf/escs/wiki/Code-Comments)
