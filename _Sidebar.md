@@ -9,7 +9,7 @@
 #### [Symbol Search](https://github.com/iogf/escs/wiki/Symbol-Search)
 #### [Block Selection](https://github.com/iogf/escs/wiki/Block-Selection)
 #### [Tabs](https://github.com/iogf/escs/wiki/Tabs)
-#### [Global Mode](https://github.com/iogf/escs/wiki/Global-Mode)
+#### [Main Mode](https://github.com/iogf/escs/wiki/Main-Mode)
 #### [Panes](https://github.com/iogf/escs/wiki/Panes)
 #### [Quick Search](https://github.com/iogf/escs/wiki/Quick-Search)
 #### [Spots](https://github.com/iogf/escs/wiki/Spots)

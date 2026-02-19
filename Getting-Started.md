@@ -51,7 +51,7 @@ Switch back to Normal mode.
 
     <Escape>
 
-Escs has also the concept of global keystrokes, the functionality of these keystrokes remain the same
+Escs has also the concept of Main keystrokes, the functionality of these keystrokes remain the same
 regardless of the minor mode Escs is in. The previous modes Normal, Insert are minor modes.
 
 ## Character Jumps

@@ -1,5 +1,5 @@
 Panes are used to split the visible region vertically/horizontally. The keystrokes to manage splits
-are defined in Global mode.
+are defined in Main mode.
 
 Open a vertical split aside the current Xstr instance.
 

@@ -1,7 +1,7 @@
 It is possible to drop Python code to be executed along the editor execution. 
 Such a feature is often used to change Escs state in some regard or perform text operations.
 
-In order to execute code just press in Global mode.
+In order to execute code just press in Main mode.
 
     <Alt-semicolon>
 
@@ -12,7 +12,7 @@ Try executing the code below.
 
     print('Hi from Escs.')
 
-In order to check the output just press the key  below in Global mode.
+In order to check the output just press the key  below in Main mode.
 
     <Alt-q>
 
@@ -27,7 +27,7 @@ Create a pane on the horizontal to log stdout.
 
     <Control-m>
 
-Both keystrokes work in Global mode. Once panes are created through
+Both keystrokes work in Main mode. Once panes are created through
 those keystrokes whatever is written to stdout it will be also printed
 on these created panes.
 

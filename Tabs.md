@@ -1,6 +1,6 @@
 Tabs are managed in Escs also through keystrokes.
 
-The keystrokes used to manage tabs are in Global mode (i.e it works 
+The keystrokes used to manage tabs are in Main mode (i.e it works 
 regardless of the minor mode Escs is in).
 
 

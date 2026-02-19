@@ -11,10 +11,10 @@ a file to be opened in the current Xstr instance.
 
     <Alt-d>
 
-Such a keystroke works in Global mode it means its event will be trigged
+Such a keystroke works in Main mode it means its event will be trigged
 regardless of the minor mode Escs is in.
 
-It is possible to open a file over a new tab, for such just use the keystroke below in Global mode.
+It is possible to open a file over a new tab, for such just use the keystroke below in Main mode.
 
     <Alt-e>
 
@@ -33,4 +33,4 @@ For saving a file under a different path/name just press.
     <Alt-a>
 
 It shows up a file dialog where it is possible to pick up a directory
-and set a name for the file. Such keystrokes above works in Global mode as well.
+and set a name for the file. Such keystrokes above works in Main mode as well.

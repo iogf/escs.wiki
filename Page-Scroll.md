@@ -1,4 +1,4 @@
-The following keystrokes are used to scroll a page up/down. These keystrokes work in Global mode.
+The following keystrokes are used to scroll a page up/down. These keystrokes work in Main mode.
 
 Scroll one page up.
 
