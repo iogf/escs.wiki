@@ -41,7 +41,6 @@
 #### [Command Plugins](https://github.com/iogf/escs/wiki/Command-Plugins)
 #### [Other Modes](https://github.com/iogf/escs/wiki/Other-Modes)
 #### [Packaging Plugins](https://github.com/iogf/escs/wiki/Packaging-Plugins)
-#### [Code Completion Plugins](https://github.com/iogf/escs/wiki/Code-Completion-Plugins)
 #### [Word Completion](https://github.com/iogf/escs/wiki/Word-Completion)
 #### [Xstr Tags](https://github.com/iogf/escs/wiki/Xstr-Tags)
 #### [Keycommand Plugins](https://github.com/iogf/escs/wiki/Keycommand-Plugins)
