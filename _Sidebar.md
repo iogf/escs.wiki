@@ -37,7 +37,6 @@
 #### [Misc Tools](https://github.com/iogf/escs/wiki/Misc-Tools)
 #### [Drop/Read Bash Data](https://github.com/iogf/escs/wiki/Drop-Read-Bash-Data)
 #### [Spawn Plugin](https://github.com/iogf/escs/wiki/Spawn-Plugin)
-#### [Pinned Modes](https://github.com/iogf/escs/wiki/Pinned-Modes)
 #### [Namespaces](https://github.com/iogf/escs/wiki/Namespaces)
 #### [Command Plugins](https://github.com/iogf/escs/wiki/Command-Plugins)
 #### [Other Modes](https://github.com/iogf/escs/wiki/Other-Modes)
