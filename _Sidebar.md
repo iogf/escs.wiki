@@ -35,8 +35,6 @@
 #### [Command Search](https://github.com/iogf/escs/wiki/Command-Search)
 #### [Code Execution](https://github.com/iogf/escs/wiki/Code-Execution)
 #### [Syntax Highlighter](https://github.com/iogf/escs/wiki/Syntax-Highlighter)
-#### [Misc Tools](https://github.com/iogf/escs/wiki/Misc-Tools)
-#### [Drop/Read Bash Data](https://github.com/iogf/escs/wiki/Drop-Read-Bash-Data)
 #### [Spawn Plugin](https://github.com/iogf/escs/wiki/Spawn-Plugin)
 #### [Namespaces](https://github.com/iogf/escs/wiki/Namespaces)
 #### [Command Plugins](https://github.com/iogf/escs/wiki/Command-Plugins)
