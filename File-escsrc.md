@@ -3,7 +3,7 @@ that is used to load plugins and pass parameters to setup Escs.
 
 The file is located in your home directory.
 
-    ~/escs/escsrc
+    ~/.escs/escsrc
 
 The file is self documented it should be straight to configure Escs
 plugins.
