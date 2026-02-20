@@ -11,7 +11,3 @@ although the beginner should go through basic topics like basic editing, basic i
 Screenshots with pygments themes.
 
 [Themes](https://github.com/iogf/escs/wiki/Screenshots)
-
-### FAQ
-
-...
