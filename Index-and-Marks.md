@@ -1,9 +1,9 @@
-An index is a string of the type shown below:
+An index is a string of the type shown below.
 
     'Line.Col'
 
 Such a string corresponds to a position of the Xstr instance. The example below should elucidate better than
-any definition. Such an example should be run through an interactive session:
+any definition. Such an example should be run through an interactive session.
 
 ~~~python
 from cspkg.xstr import Xstr
@@ -26,7 +26,7 @@ xstr.delete('1.4', '1.5')
 Marks are strings that corresponds to positions of the Xstr instance. The marks can 
 change its position according to text being deleted or inserted.
 
-Consider the following example:
+Consider the following example.
 
 ~~~python
 from cspkg.xstr import Xstr
@@ -53,7 +53,7 @@ There are other important marks as 'insert lineend' that maps
 the end of the cursor line, the 'insert linestart' that maps the 
 beginning of the cursor line.
 
-Example:
+Example.
 
 ~~~python
 # It would insert the string 'alpha' to the end of the cursor line.
@@ -68,7 +68,7 @@ xstr.index('insert lineend')
 ~~~
 
 There are other kind of possible marks used line. 'insert +1c' that corresponds to 1 character
-after the cursor position. The example below shows better:
+after the cursor position. The example below shows better.
 
 ~~~python
 # It deletes the char at the cursor position.
@@ -81,7 +81,7 @@ xstr.delete('insert +1c', 'insert +2c')
 You could use a negative index like 'insert -1c' that means one char back the cursor position.
 Other possible marks are 'insert linestart +1c' that means one char after the beginning of the cursor line.
 
-Example:
+Example.
 
 ~~~python
 # It deletes the first char of the cursor line.
@@ -91,15 +91,15 @@ xstr.delete('insert linestart', 'insert linestart +1c')
 Try playing with 'insert lineend -1c' as well. It is possible to have marks relative to lines, this is very useful.
 You could try the following marks 'insert +1l' and 'insert -1l' these means one line down the cursor position
 and one line up the cursor position. You could even have stuff like 'insert +1l linestart +1c' that means one line
-down the cursor position and one char ahead the beginning of the line down the cursor position :P
+down the cursor position and one char ahead the beginning of the line down the cursor position .P
 
-Try:
+Try.
 
 ~~~python
 xstr.delete('insert +1l linestart', 'insert +1l linestart +1c')
 ~~~
 
-You could use an index instead of a mark like '4.3 +1l' as well.:
+You could use an index instead of a mark like '4.3 +1l' as well..
 
 ~~~python
 # It would insert the char '#' at the position 3.3'.
