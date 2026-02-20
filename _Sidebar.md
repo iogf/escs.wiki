@@ -32,7 +32,6 @@
 #### [GDB Debugger](https://github.com/iogf/escs/wiki/GDB-Debugger)
 #### [Nodejs Debugger](https://github.com/iogf/escs/wiki/Nodejs-Debugger)
 #### [Basic Commands](https://github.com/iogf/escs/wiki/Basic-Commands)
-#### [Command Search](https://github.com/iogf/escs/wiki/Command-Search)
 #### [Code Execution](https://github.com/iogf/escs/wiki/Code-Execution)
 #### [Syntax Highlighter](https://github.com/iogf/escs/wiki/Syntax-Highlighter)
 #### [Spawn Plugin](https://github.com/iogf/escs/wiki/Spawn-Plugin)
