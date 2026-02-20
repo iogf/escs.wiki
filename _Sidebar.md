@@ -49,6 +49,5 @@
 #### [Tkinter Events](https://github.com/iogf/escs/wiki/Tkinter-Events)
 #### [Adding Modes](https://github.com/iogf/escs/wiki/Adding-Modes)
 #### [LinePicker Widget](https://github.com/iogf/escs/wiki/LinePicker-widget)
-#### [Debuggers](https://github.com/iogf/escs/wiki/Debuggers)
 #### [Packaging Plugins](https://github.com/iogf/escs/wiki/Packaging-Plugins)
 
