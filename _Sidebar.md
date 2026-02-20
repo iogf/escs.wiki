@@ -25,6 +25,7 @@
 #### [Python Mode](https://github.com/iogf/escs/wiki/Python-Mode)
 #### [Golang Mode](https://github.com/iogf/escs/wiki/Golang-Mode)
 #### [C Mode](https://github.com/iogf/escs/wiki/C-Mode)
+#### [Html Mode](https://github.com/iogf/escs/wiki/Html-Mode)
 #### [Vulture Plugin](https://github.com/iogf/escs/wiki/Vulture-Plugin)
 #### [Mypy Plugin](https://github.com/iogf/escs/wiki/Mypy)
 #### [Pyflakes Plugin](https://github.com/iogf/escs/wiki/Pyflakes)
