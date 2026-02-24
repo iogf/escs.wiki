@@ -1,5 +1,17 @@
 Escs integrates with Vulture that is used to find and remove unused or dead code.
 
+It has to be first enabled in the ~/.escs/escsrc file.
+
+Search and Just uncomment the lines below.
+
+     # Perform python code analysis to find unused code. 
+     # It uses vulture lib.
+     # from cspkg.plugins.vulture import Vulture
+     # path = '/path/to/vulture'
+     # Vulture.c_path(path)
+     # load_module(Vulture)    
+     
+
 The following keystrokes are available in Python mode.
 
 Check module.
