@@ -14,13 +14,20 @@ in your ~/.Escs/Escsrc file.
 
     # Auto completion using ycmd. 
     # Warning: Don't use it with jedi auto completion.
-    
     # from cspkg.plugins.ycmd.client import YcmdCompletion
-    # YCMD_PATH = '/home/user/projects/ycmd-code/'
+    
+    # When port is None it lets the OS to find 
+    # an unused port.
+    # path = '/home/user/projects/ycmd-code/'
+    # port = None
     # 
     # YcmdCompletion.c_autoload_xconf(False)
-    # YcmdCompletion.setup(YCMD_PATH)
-    # load_cls(YcmdCompletion)   
+    # YcmdCompletion.c_path(path)
+    # YcmdCompletion.c_port(port)
+    # YcmdCompletion.init_dconf()
+    # YcmdCompletion.setup()
+    # 
+    # load_cls(YcmdCompletion)    
     
 Then umcomment and set up your Ycmd package path. 
 
@@ -57,12 +64,22 @@ In Main mode.
    
 ### Usage
 
+In order to use Ycmd in a given Xstr instance it demands to be first
+enabled. For such just switch to the Xstr instance that you want to get
+Ycmd enabled then hit the following keystroke in Extra mode.
+
 Just hit:
+    <Key-n>
+
+That will show a message on the status that Ycmd was enabled for that filename.
+
+Once it was enabled then you can start using Ycmd for completions with the following keystroke
+below it works in Extra mode as well. 
 
     <Key-period>
 
 
-In Extra mode, it would be enough to popup a window with the possible completions
+It would be enough to popup a window with the possible completions
 for the word under the cursor.
 
 **Note:** For getting in Extra mode just press the key below in Main mode.
