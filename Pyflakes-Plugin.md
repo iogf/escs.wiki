@@ -1,5 +1,17 @@
-Escs integrates with Pyflakes to find errors, Pyflakes is an analsysis tool. The following
-keystrokes are available in Python mode.
+Escs integrates with Pyflakes to find errors, Pyflakes is an analsysis tool. 
+
+For Pyflakes usage it demands to first enable it in your ~/.escs/escsrc file.
+For such just find and uncomment the lines below.
+
+    # Keystrokes to perform static analysis. 
+    # It uses pyflakes framework.
+    
+    # from cspkg.plugins.pyflakes import Pyflakes
+    # path = '/path/to/pyflakes'
+    # Pyflakes.c_path(path)
+    # load_cls(Pyflakes)
+    
+The following keystrokes are available in Python mode.
 
 Check module.
 
