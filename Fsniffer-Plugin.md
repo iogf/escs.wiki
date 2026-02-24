@@ -1,5 +1,15 @@
 The Fsniffer plugin is used to locate files using the unix locate command.
+The results are shown on a modal dialog window.
 
+It demands to have the following lines to be uncommented in your ~/.escs/escsrc file.
+
+    # It is used to open files quickly. 
+    # It makes usage of unix locate program. The results
+    # are displayed on an option window.
+    
+    # from cspkg.plugins import fsniffer
+    # load_module(fsniffer)
+    
 Given the following string.
 
     user lo screen
