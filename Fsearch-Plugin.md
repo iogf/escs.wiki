@@ -4,6 +4,14 @@ command.
 The results of the execution of the locate command are dumped in the
 current Xstr instance.
 
+It demands to first uncomment the lines below in your ~/.escs/escsrc file.
+
+    # Search for filenames using unix locate command.
+    # It dumps the results in the current Xstr instance.
+    
+    # from cspkg.plugins import fsearch
+    # load_module(fsearch)
+    
 In order to perform a search just press the key in Normal mode.
 
     <Key-C>
