@@ -6,8 +6,3 @@ as well as extending escs with plugins.
 This Wiki should serve as a reference too, there isn't a strict order for going through the topics
 although the beginner should go through basic topics like basic editing, basic io, basic commands etc.
 
-### Screenshots
-
-Screenshots with pygments themes.
-
-[Themes](https://github.com/iogf/escs/wiki/Screenshots)

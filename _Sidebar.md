@@ -19,7 +19,7 @@
 #### [Sniper Plugin](https://github.com/iogf/escs/wiki/Sniper-Plugin)
 #### [Fsniffer Plugin](https://github.com/iogf/escs/wiki/Fsniffer-Plugin)
 #### [Fsearch Plugin](https://github.com/iogf/escs/wiki/Fstmt-Plugin)
-#### [Html Syntax Checker](https://github.com/iogf/escs/wiki/Html-Syntax-Checker)
+#### [Html Checker](https://github.com/iogf/escs/wiki/Html-Checker)
 #### [Python Completion](https://github.com/iogf/escs/wiki/Python-Completion)
 #### [Python Mode](https://github.com/iogf/escs/wiki/Python-Mode)
 #### [Golang Mode](https://github.com/iogf/escs/wiki/Golang-Mode)
@@ -49,4 +49,6 @@
 #### [Adding Modes](https://github.com/iogf/escs/wiki/Adding-Modes)
 #### [LinePicker Widget](https://github.com/iogf/escs/wiki/LinePicker-widget)
 #### [Packaging Plugins](https://github.com/iogf/escs/wiki/Packaging-Plugins)
+#### [Keystroke-Conflicts](https://github.com/iogf/escs/Keystroke-Conflicts)
+
 
