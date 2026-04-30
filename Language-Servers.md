@@ -22,7 +22,7 @@ There are built-in plugins like.
     lsp_completion
         **Used for auto-completion.**
     lsp_resolve
-        **Used to additional info for a completion item.**
+        **Additional info for a completion item.**
     lsp_hover 
         **Fetch docs/types for a symbol.**
     lsp_sighelp
