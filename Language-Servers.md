@@ -84,7 +84,7 @@ Support for specific document types through third-party plugins could be added w
 of new modes. Escs doesn't have a built-in mode for working with Scheme but In case you decided to use escs LSP features 
 with scheme programming language then it would be a matter of implementing a mode then proceeding as in the example above.
 
-**Note: Check how to extend Escs with modes**
+**Note: Check how to extend Escs with modes.**
 
 The auto completion keystroke would be available in the Scheme mode through a scheme LSP server. The same approach would
 work similarly for other LSP methods/features.
