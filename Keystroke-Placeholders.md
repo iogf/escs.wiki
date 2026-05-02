@@ -61,7 +61,7 @@ from escs_sneak import Snake
 
 class Otter(Plugin):
     def __init__(self, xstr):
-        self.add_kmap(SnakeNS, Snake, '<Do-Stuff>', self.do_stuff)
+        self.add_kmap(OtherNS, Snake, '<Do-Stuff>', self.do_stuff)
 ```
 
 Users would import and change `<Do-Stuff>` placeholder to the most suitable keystroke according
