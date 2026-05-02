@@ -42,10 +42,12 @@
 #### [Spawn Plugin](https://github.com/iogf/escs/wiki/Spawn-Plugin)
 #### [Namespaces](https://github.com/iogf/escs/wiki/Namespaces)
 #### [Plugin Archtecture](https://github.com/iogf/escs/wiki/Plugin-Archtecture)
-#### [Command Plugins](https://github.com/iogf/escs/wiki/Command-Plugins)
 #### [External-Plugins](https://github.com/iogf/escs/wiki/External-Plugins)
+#### [Keystroke-Conflicts](https://github.com/iogf/escs/Keystroke-Conflicts)
 #### [Keystroke-Placeholders](https://github.com/iogf/escs/wiki/Keystroke-Placeholders)
+#### [Keyboard Layout](https://github.com/iogf/escs/wiki/Keyboard-Layout)
 #### [Mode-Extensions](https://github.com/iogf/escs/wiki/Mode-Extensions)
+#### [Command Plugins](https://github.com/iogf/escs/wiki/Command-Plugins)
 #### [Xstr Widget](https://github.com/iogf/escs/wiki/Xstr-Widget)
 #### [Index and Marks](https://github.com/iogf/escs/wiki/Index-and-Marks)
 #### [Xstr Tags](https://github.com/iogf/escs/wiki/Xstr-Tags)
@@ -53,6 +55,5 @@
 #### [Tkinter Events](https://github.com/iogf/escs/wiki/Tkinter-Events)
 #### [LinePicker Widget](https://github.com/iogf/escs/wiki/LinePicker-widget)
 #### [Packaging Plugins](https://github.com/iogf/escs/wiki/Packaging-Plugins)
-#### [Keystroke-Conflicts](https://github.com/iogf/escs/Keystroke-Conflicts)
 
 
