@@ -50,7 +50,7 @@ stuff when your Escs is in Snake mode.
 You first installs the plugin that implements the Snake mode.
 
 ```python
-    pip install escs_ser
+    pip install escs_snake
 ```
 
 Then you load it in your escsrc file so you are ready to implement your plugin that 
