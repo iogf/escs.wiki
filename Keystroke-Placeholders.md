@@ -13,7 +13,7 @@ from cspkg.plugins.normal_mode import Normal
 class Falcon(Plugin):
     def __init__(self, xstr):
         self.add_kmap(FalconNS, Normal, 
-            '<Switch-Falcon-Mode>', self.do_stuff)
+            '<Falcon-Switch-Mode>', self.do_stuff)
 
         # It is optional to use placeholders since escs_falcon 
         # implements Falcon mode.
@@ -21,10 +21,13 @@ class Falcon(Plugin):
 
 ```
 
+**Note: Keystroke placeholder's names should start with the plugin name then a string
+that is exposing its functionality.**
+
 Could be configured in your escsrc with.
 
 ```python
-chkmap(FalconNS, (Normal, '<Switch-Falcon-Mode>'), (Normal, '<Key-1>'))
+chkmap(FalconNS, (Normal, '<Falcon-Switch-Mode>'), (Normal, '<Key-1>'))
 ```
 
 The chkmap calls should be added in the beginning of the escsrc file.
@@ -61,10 +64,12 @@ from escs_sneak import Snake
 
 class Otter(Plugin):
     def __init__(self, xstr):
-        self.add_kmap(OtherNS, Snake, '<Do-Stuff>', self.do_stuff)
+        # As Snake mode is implemented off Otter then we use a placeholder
+        # for users customization.
+        self.add_kmap(OtherNS, Snake, '<Otter-Do-Stuff>', self.do_stuff)
 ```
 
-Users would import and change `<Do-Stuff>` placeholder to the most suitable keystroke according
+Users would import and change `<Otter-Do-Stuff>` placeholder to the most suitable keystroke according
 with their needs.
 
 
