@@ -40,7 +40,7 @@
 #### [Code Execution](https://github.com/iogf/escs/wiki/Code-Execution)
 #### [Syntax Highlighter](https://github.com/iogf/escs/wiki/Syntax-Highlighter)
 #### [Spawn Plugin](https://github.com/iogf/escs/wiki/Spawn-Plugin)
-#### [Namespaces](https://github.com/iogf/escs/wiki/Namespaces)
+#### [Plugin-Namespaces](https://github.com/iogf/escs/wiki/Plugin-Namespaces)
 #### [Plugin Archtecture](https://github.com/iogf/escs/wiki/Plugin-Archtecture)
 #### [External-Plugins](https://github.com/iogf/escs/wiki/External-Plugins)
 #### [Keystroke-Conflicts](https://github.com/iogf/escs/Keystroke-Conflicts)
