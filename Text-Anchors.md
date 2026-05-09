@@ -1,4 +1,4 @@
-Spots are like text marks that are dropped in the text regions
+Anchors are like text marks that are dropped in the text regions
 to jump back to them later.
 
 Escs implements two modes to achieve it is Jump and Drop.
