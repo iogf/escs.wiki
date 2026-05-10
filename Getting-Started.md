@@ -1,12 +1,20 @@
 
 ## Basic Modes
 
-The most important modes of Escs are Normal and Insert. There are other 
-modes like Python, Golang etc. In order to get used to Escs it is necessary
-to know how to change between modes also learn some concepts.
+The most important modes of Escs are its minor modes Normal and Insert also its unique
+major mode Main. 
+
+The keystrokes that are implemented in Main are meant to be major keystrokes. Such keystrokes
+are handled regardless of the minor mode that is active.
+
+**Note:** The terms major keystroke and primary keystroke will be used as synonyms.
+When a keystroke is implemented in a minor mode then it is meant to be a minor keystroke.
+
+There are other minor modes like Python, Golang etc. In order to get used to Escs it is necessary
+to know how to change between minor modes. 
 
 Escs is an editor that makes only usage of the keyboard to do editting of
-files. When a keystroke is issued it executes an operation based on the
+files. When a keystroke is issued it executes an operation/function based on the
 actual mode it is on.
 
 Start Escs with the following command. The option `-v` starts it in verbose mode.
@@ -17,10 +25,11 @@ Escs will be initially in Normal mode. Issue the following keystroke.
 
     <Key-i>
 
-**Note:** Escs displays on the statusbar the mode it is in. You will notice
-that it changes from Normal to Insert.
-
 It will change the editor to Insert mode where it is possible to insert text.
+
+**Note:** Escs displays on the statusbar the minor mode it is in. You will notice
+that it changes from Normal to Insert. The unique major mode Main is not visible on the statusbar.
+
 Type something then press the keystroke below to switch back to Normal mode.
 
     <Escape>
@@ -51,13 +60,10 @@ Switch back to Normal mode.
 
     <Escape>
 
-Escs has also the concept of Main keystrokes, the functionality of these keystrokes remain the same
-regardless of the minor mode Escs is in. The previous modes Normal, Insert are minor modes.
-
-## Character Jumps
+## Cursor Jumps
 
 The cursor is one of the most important things in Escs. In order to move
-it around one uses the following keystrokes.
+it around one uses the following keystrokes in Normal mode.
 
 Move cursor up.
 
@@ -78,8 +84,25 @@ Move cursor to the left.
 For a matter of practicing just try inserting content then getting back to Normal mode to practice
 these keystrokes in case you aren't coming from Vim.
 
-One of the strongest keys in modal editors it is that using keys it makes easy to get stuff done
-because you don't need to use mouse to scroll up/down nor to search for functionalities.
+There are also major keystrokes (i.e work in Main mode).
+
+Move cursor up.
+
+    <Alt-f>
+
+Move cursor down.
+
+    <Alt-d>
+
+Move cursor to the right.
+
+    <Alt-m>
+
+Move cursor to the left.
+
+    <Alt-n>
+
+These keystrokes are useful when working off Normal mode (e.g Insert mode, Python mode).
 
 ## Line Start/End Jumps
 
@@ -104,6 +127,19 @@ Jump to the end of the line.
     <Key-p>
 
 Try practicing these keystrokes.
+
+There are also major keystrokes for performing line jumps.
+
+Jump to the beginning of the cursor line.
+
+    <Alt-a>
+
+Jump the end of the cursor line.
+
+    <Alt-e>
+
+**Note: Major keystrokes are implemented in Main mode (i.e its unique major mode)
+and are usually using Alt modifier.
 
 ## Text Start/End Jumps
 
@@ -131,6 +167,16 @@ Place cursor at the end of the text.
 
     <Key-c>
 
+There are also major keystrokes for jumping to the beginning/end of the text.
+
+Jump to the beginning of the text.
+
+    <Alt-g>
+
+Jump to the end of the text.
+
+    <Alt-b>
+
 ## Word Jumps
 
 In order to jump one word left/right one can use the following keystrokes.
@@ -145,11 +191,14 @@ Move cursor one word right.
     <Alt-l>
 
 These previous keystrokes work regardless of the mode Escs is in. 
-They work in primary mode state i.e Main.
+They work in primary mode state (i.e Main).
+
+**Note: There are no built-in keystrokes for performing word jumps in Normal mode.
+These are implemented only in its major mode Main.
 
 ## Line Remotion
 
-I use this one a lot. Switch to Normal mode then place the cursor at a given line, then press:
+Switch to Normal mode then place the cursor at a given line, then press:
 
     <Key-D>
 
