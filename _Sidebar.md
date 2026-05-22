@@ -10,7 +10,7 @@
 #### [Tabs](https://github.com/iogf/escs/wiki/Tabs)
 #### [Panes](https://github.com/iogf/escs/wiki/Panes)
 #### [Quick Search](https://github.com/iogf/escs/wiki/Quick-Search)
-#### [Text Anchors](https://github.com/iogf/escs/wiki/Text Anchors)
+#### [Text Anchors](https://github.com/iogf/escs/wiki/Text-Anchors)
 #### [Settings File](https://github.com/iogf/escs/wiki/Settings-file)
 #### [Regex Search](https://github.com/iogf/escs/wiki/Regex-Search)
 #### [Word Search](https://github.com/iogf/escs/wiki/Word-Search)
