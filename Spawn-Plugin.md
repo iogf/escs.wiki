@@ -154,3 +154,8 @@ def some_other_process():
 Place that in your ~/.escs/escsrc file, you can put it after spawn
 imports. The command will be available to be executed from escs.
 
+**Note:** When running a bash process it might contain color characters just add to your .bashrc
+file the following line.
+
+    export TERM=dumb
+
