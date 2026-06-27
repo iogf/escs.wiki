@@ -44,7 +44,6 @@
 #### [Plugin-Namespaces](https://github.com/iogf/escs/wiki/Plugin-Namespaces)
 #### [Plugin Architecture](https://github.com/iogf/escs/wiki/Plugin-Architecture)
 #### [External-Plugins](https://github.com/iogf/escs/wiki/External-Plugins)
-#### [Keystroke-Conflicts](https://github.com/iogf/escs/Keystroke-Conflicts)
 #### [Keystroke-Shortcuts](https://github.com/iogf/escs/Keystroke-Shortcuts)
 #### [Keystroke-Placeholders](https://github.com/iogf/escs/wiki/Keystroke-Placeholders)
 #### [Keyboard Layout](https://github.com/iogf/escs/wiki/Keyboard-Layout)

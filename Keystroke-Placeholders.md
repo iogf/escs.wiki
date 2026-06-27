@@ -50,6 +50,10 @@ The Snake mode is for working with a programming language and you decided
 you want to implement a plugin that has keystrokes to do some cool 
 stuff when your Escs is in Snake mode. 
 
+Your plugin will be named wings it will added functionality to the `escs_snake`
+plugin that implements a Snake mode with some cool operations.
+
+
 You first installs the plugin that implements the Snake mode.
 
 ```python
@@ -57,19 +61,19 @@ You first installs the plugin that implements the Snake mode.
 ```
 
 Then you load it in your escsrc file so you are ready to implement your plugin that 
-will be named escs_otter. In such case you'll use placeholders as well.
+will be named `escs_wings`. In such case you'll use placeholders as well.
 
 ```python
 from escs_sneak import Snake
 
-class Otter(Plugin):
+class Wings(Plugin):
     def __init__(self, xstr):
-        # As Snake mode is implemented off Otter then we use a placeholder
+        # As Snake mode is implemented off Wings then we use a placeholder
         # for users customization.
-        self.add_kmap(OtherNS, Snake, '<Otter-Do-Stuff>', self.do_stuff)
+        self.add_kmap(OtherNS, Snake, '<Wings-Do-Stuff>', self.do_stuff)
 ```
 
-Users would import and change `<Otter-Do-Stuff>` placeholder to the most suitable keystroke according
+Users would import and change `<Wings-Do-Stuff>` placeholder to the most suitable keystroke according
 with their needs.
 
 
