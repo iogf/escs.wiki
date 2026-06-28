@@ -10,6 +10,9 @@ keystroke/event placeholder for further user customization.
 from escs_falcon import FalconNS, Falcon
 from cspkg.plugins.normal_mode import Normal
 
+class FalconNS(Namespace):
+    pass
+
 class Falcon(Plugin):
     def __init__(self, xstr):
         self.add_kmap(FalconNS, Normal, 
@@ -66,11 +69,14 @@ will be named `escs_wings`. In such case you'll use placeholders as well.
 ```python
 from escs_sneak import Snake
 
+class WingsNS(Namespace):
+    pass
+
 class Wings(Plugin):
     def __init__(self, xstr):
         # As Snake mode is implemented off Wings then we use a placeholder
         # for users customization.
-        self.add_kmap(OtherNS, Snake, '<Wings-Do-Stuff>', self.do_stuff)
+        self.add_kmap(WingsNS, Snake, '<Wings-Do-Stuff>', self.do_stuff)
 ```
 
 Users would import and change `<Wings-Do-Stuff>` placeholder to the most suitable keystroke according
