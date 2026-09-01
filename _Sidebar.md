@@ -46,7 +46,6 @@
 #### [Builtin-Plugins](https://github.com/iogf/escs/wiki/Builtin-Plugins)
 #### [External-Plugins](https://github.com/iogf/escs/wiki/External-Plugins)
 #### [Keystroke-Placeholders](https://github.com/iogf/escs/wiki/Keystroke-Placeholders)
-#### [Keystroke-Conflicts](https://github.com/iogf/escs/Keystroke-Conflicts)
 #### [Keyboard Layout](https://github.com/iogf/escs/wiki/Keyboard-Layout)
 #### [Command Plugins](https://github.com/iogf/escs/wiki/Command-Plugins)
 #### [Xstr Widget](https://github.com/iogf/escs/wiki/Xstr-Widget)
