@@ -57,7 +57,7 @@
 #### [LinePicker Widget](https://github.com/iogf/escs/wiki/LinePicker-widget)
 #### [Packaging Plugins](https://github.com/iogf/escs/wiki/Packaging-Plugins)
 #### [Debuggers Architecture ](https://github.com/iogf/escs/wiki/Debuggers-Architecture)
-#### [Tests Architecture](https://github.com/iogf/escs/wiki/Tests-Architecture)
+#### [Tests Development](https://github.com/iogf/escs/wiki/Tests-Development)
 
 
 
