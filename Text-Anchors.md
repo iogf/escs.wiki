@@ -5,7 +5,7 @@ Escs implements two modes to achieve it is Jump and Drop.
 
 Once entering Drop mode in Main mode with.
 
-    <Alt-bracketleft>
+    <Alt-c>
 
 It will change the statusbar mode field to Drop then whatever keystroke
 is pressed it will drop a mark at the cursor position.
@@ -20,7 +20,7 @@ In Drop mode then jump to the beginning of the file in Normal mode with.
 
 Now switch to Jump mode with.
 
-    <Alt-bracketright>
+    <Alt-v>
 
 Then press.
 
