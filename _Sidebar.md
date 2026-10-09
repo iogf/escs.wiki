@@ -22,6 +22,7 @@
 #### [Word Completion](https://github.com/iogf/escs/wiki/Word-Completion)
 #### [Extra Mode](https://github.com/iogf/escs/wiki/Extra-Mode)
 #### [Python Completion](https://github.com/iogf/escs/wiki/Python-Completion)
+#### [ProgMode Plugin](https://github.com/iogf/escs/wiki/ProgMode-Plugin)
 #### [Python Mode](https://github.com/iogf/escs/wiki/Python-Mode)
 #### [Golang Mode](https://github.com/iogf/escs/wiki/Golang-Mode)
 #### [Javascript Mode](https://github.com/iogf/escs/wiki/Javascript-Mode)
